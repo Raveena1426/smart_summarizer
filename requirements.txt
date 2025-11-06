@@ -1,0 +1,9 @@
+streamlit>=1.38.0
+python-dotenv>=1.0.1
+PyPDF2>=3.0.1
+PyMuPDF>=1.22.0
+Pillow>=9.0.0
+requests>=2.28.0
+google-genai>=0.1.0
+# Optional (if you want local OCR):
+pytesseract>=0.3.10
